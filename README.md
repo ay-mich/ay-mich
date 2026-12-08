@@ -7,4 +7,4 @@ I build data platforms and open-source tools. I like working across the whole sy
 - **[NoPII](https://github.com/ay-mich/nopii)** is a Python CLI and SDK for detecting and transforming sensitive data using YAML policies. [PyPI](https://pypi.org/project/nopii/) · [API docs](https://ay-mich.github.io/nopii/)
 - **[ASX Shorts](https://github.com/ay-mich/asxshorts)** is a Python client and CLI that retrieves, caches, and parses ASIC short position reports for ASX-listed securities. [PyPI](https://pypi.org/project/asxshorts/) · [API docs](https://ay-mich.github.io/asxshorts/)
 
-[Portfolio](https://aydenmich.me/) · [LinkedIn](https://www.linkedin.com/in/aydenmich/)
+[LinkedIn](https://www.linkedin.com/in/aydenmich/)
