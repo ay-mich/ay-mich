@@ -1,14 +1,14 @@
-# Ayden Mich
+I build data platforms and open-source tools. Two questions come up a lot in my work. What can we learn without collecting sensitive data? And how do we tell the difference between zero activity and missing data?
 
-I build data platforms and open-source tools. I like working across the whole system, from how data is collected and modelled to what people can learn from it.
+**[Metis](https://github.com/ay-mich/metis)** helps teams track adoption, cost and reliability across AI coding agents. By default, it drops prompts and responses before telemetry reaches Redpanda or PostgreSQL. [See the architecture](https://github.com/ay-mich/metis/blob/main/docs/ARCHITECTURE.md).
 
-## Projects
+**[Kleio](https://github.com/ay-mich/kleio)** keeps GitHub traffic and PyPI and npm downloads in SQLite. A day with zero visits counts towards a trend. A missing day stays unknown. [See how the reporting windows work](https://github.com/ay-mich/kleio#package-downloads).
 
-- **[Metis](https://github.com/ay-mich/metis)** collects OpenTelemetry from AI coding agents to help teams understand adoption, cost, and reliability. The self-hosted stack uses FastAPI, Redpanda, PostgreSQL, and React.
-- **[Metron](https://github.com/ay-mich/metron)** shows how you spend time on Android. A native Kotlin module reads Android usage events, and the app stores usage data locally.
-- **[Palla](https://github.com/ay-mich/palla)** is a Python CLI and SDK for detecting and transforming sensitive data using YAML policies. [PyPI](https://pypi.org/project/palla/) · [API docs](https://ay-mich.github.io/palla/)
-- **[ASX Shorts](https://github.com/ay-mich/asxshorts)** is a Python client and CLI that retrieves, caches, and parses ASIC short position reports for ASX-listed securities. [PyPI](https://pypi.org/project/asxshorts/) · [API docs](https://ay-mich.github.io/asxshorts/)
+### More of my work
 
-## Contact
+- [Palla](https://github.com/ay-mich/palla) applies the same masking policy to sensitive data from Python or the command line. [Examples](https://github.com/ay-mich/palla/tree/v0.2.0/examples)
+- [ASX Shorts](https://github.com/ay-mich/asxshorts) turns ASIC reports into queryable datasets and flags gaps in the reporting calendar. [Examples](https://github.com/ay-mich/asxshorts/tree/v0.1.3/examples)
+- [Klados](https://github.com/ay-mich/klados) checks which Git worktrees are safe to retire, including checks for ignored files. [Cleanup safeguards](https://github.com/ay-mich/klados#cleanup)
+- [Metron](https://github.com/ay-mich/metron) tracks Android screen time on the device using Kotlin and SQLite. [Privacy and storage](https://github.com/ay-mich/metron/blob/main/docs/privacy.md)
 
 [LinkedIn](https://www.linkedin.com/in/aydenmich/)
