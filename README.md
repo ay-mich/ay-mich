@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/signal.png">
-  <img src="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/signal.gif" width="960" alt="A wave of dots forms the initials AM">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/current.png">
+  <img src="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/current.gif" width="960" alt="A flowing wave of teal and blue dots">
 </picture>
 
 I build software with AI coding agents. My background in data engineering still shapes the questions I ask. What can I leave out? What happens when the data is incomplete?
