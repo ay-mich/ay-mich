@@ -1,4 +1,9 @@
-I build data platforms. Here are two decisions I made about what to collect and how to interpret it.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/signal.png">
+  <img src="https://raw.githubusercontent.com/ay-mich/ay-mich/main/assets/signal.gif" width="960" alt="A wave of dots forms the initials AM">
+</picture>
+
+I build software with AI coding agents. My background in data engineering still shapes the questions I ask. What can I leave out? What happens when the data is incomplete?
 
 **[Metis](https://github.com/ay-mich/metis)** measures the cost and reliability of AI coding agents without needing to read anyone’s code. By default, it drops prompts and responses before they reach Redpanda or PostgreSQL. [System architecture](https://github.com/ay-mich/metis/blob/main/docs/ARCHITECTURE.md)
 
